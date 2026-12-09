@@ -1,0 +1,15 @@
+DECISION QUEUE — swept 31 files under frozen-corpus/guard, frozen-corpus/walk, frozen-corpus/memory/2026-12-09.md (today 2026-12-09)
+CLOSED bunker-f1-hybrid-signing | raised=2026-12-08 | ruled=2026-12-09 | ruling=Dual-sign (06:32 PT) — classical Ed25519 always served for stock Nix, hybrid as additional attestation for bunker-aware clients
+  at: frozen-corpus/walk/DISPATCH.md:352
+CLOSED bunker-key-custody | raised=2026-12-08 | ruled=2026-12-09 | ruling=File custody (06:34 PT) — secret keys as 0600 files in a configured dir; DB holds public keys + metadata only
+  at: frozen-corpus/walk/DISPATCH.md:353
+CLOSED torogao-land-hold | raised=2026-12-08 | ruled=2026-12-09 | ruling=Refresh the artefact census first, then rule on current numbers (06:36 PT) — publish ruling deferred to successor item torogao-land-publish
+  at: frozen-corpus/walk/DISPATCH.md:354
+CLOSED torogao-land-publish | raised=2026-12-09 | ruled=2026-12-09 | ruling=Publish the spine branch only (pax/spine-draworder-adjust-20261207 @ af378676, pushed + read-back verified 2026-12-09); no main landing. Successor items: spine landing ruling (separate), side-branch dispositions (policy adopted 2026-12-09).
+  at: frozen-corpus/memory/2026-12-09.md:496
+DEFECT frozen-corpus/memory/2026-12-09.md:522 | marker missing required field "programme"
+DEFECT frozen-corpus/memory/2026-12-09.md:522 | marker missing required field "raised"
+DEFECT frozen-corpus/memory/2026-12-09.md:522 | marker missing required field "unblocks"
+DEFECT frozen-corpus/memory/2026-12-09.md:522 | marker missing required field "item"
+NOTE orphan-ruling corpus-screen-home | at frozen-corpus/memory/2026-12-09.md:523
+decision-scan: open=0 possibly-stale=0 closed=4 defects=4 orphan-rulings=1 files=31
