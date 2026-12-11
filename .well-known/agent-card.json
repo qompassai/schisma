@@ -1,0 +1,70 @@
+{
+  "capabilities": {
+    "extensions": [
+      {
+        "description": "This agent's interface is MCP over stdio, not A2A. The card is a capability manifest and discovery record, not an A2A endpoint declaration; no A2A endpoint exists for this agent. The params carry the invocation facts a client config generator needs to wire this server from the card alone.",
+        "params": {
+          "generatedFrom": {
+            "date": "2026-12-11",
+            "generator": "fleet shape-cure lane C 2026-12-11 (authored from repo manifest + README; not install-generated)",
+            "sourceCommit": "104b495"
+          },
+          "implementation": "rust-library",
+          "interface": "mcp",
+          "invocation": {
+            "args": [],
+            "command": "/opt/schisma/bin/schisma",
+            "protocolEra": "2026-07-28",
+            "transport": "stdio"
+          },
+          "registryName": "ai.qompass/schisma"
+        },
+        "required": false,
+        "uri": "https://qompass.ai/extensions/mcp-interface/v1"
+      }
+    ],
+    "pushNotifications": false,
+    "streaming": false
+  },
+  "defaultInputModes": [
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json"
+  ],
+  "description": "In-situ self-verification instrument: a host surface embeds this crate to answer 'is this working as it should, here, now' - a bounded local probe log, a registry of declared invariant checks, and verdict records in the estate gate vocabulary (schisma/verdict/1). Local only: zero dependencies, no network surface. Schisma is a library crate with no binary and no /opt install: the invocation is the declared /opt path of record and this identity is authored from the crate manifest.",
+  "documentationUrl": "https://github.com/qompassai/schisma",
+  "name": "Schisma",
+  "provider": {
+    "organization": "Qompass AI",
+    "url": "https://qompass.ai"
+  },
+  "skills": [
+    {
+      "description": "Bounded local probe log and a registry of declared invariant checks for host surfaces.",
+      "id": "self-verification",
+      "name": "Self-verification",
+      "tags": [
+        "mcp",
+        "schisma"
+      ]
+    },
+    {
+      "description": "Verdict records in the estate gate vocabulary (schisma/verdict/1).",
+      "id": "verdict-records",
+      "name": "Verdict records",
+      "tags": [
+        "mcp",
+        "schisma"
+      ]
+    }
+  ],
+  "supportedInterfaces": [
+    {
+      "protocolBinding": "https://qompass.ai/extensions/mcp-interface/v1",
+      "protocolVersion": "1.0",
+      "url": "/opt/schisma/bin/schisma"
+    }
+  ],
+  "version": "0.1.0"
+}

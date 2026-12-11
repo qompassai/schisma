@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "ai.qompass/identity": {
+        "about": "https://qompass.ai/about",
+        "contact": "mailto:map@qompass.ai",
+        "cratesIoMaintainer": "https://crates.io/users/PhaedrusFlow",
+        "githubMaintainer": "https://github.com/PhaedrusFlow",
+        "githubOrganization": "https://github.com/qompassai",
+        "gitlabMaintainer": "https://gitlab.com/PhaedrusFlow",
+        "huggingFace": "https://huggingface.co/qompass",
+        "mcpCatalog": "https://qompass.ai/solutions/mcp-servers/",
+        "orcid": "https://orcid.org/0000-0002-0302-4812",
+        "publisher": "Qompass AI",
+        "zenodoCommunity": "https://zenodo.org/communities/qompassai"
+      },
+      "ai.qompass/schisma/generated-from": {
+        "date": "2026-12-11",
+        "generator": "fleet shape-cure lane C 2026-12-11 (authored from repo manifest + README; not install-generated)",
+        "sourceCommit": "104b495"
+      }
+    }
+  },
+  "description": "In-situ self-verification instrument: a host surface embeds this crate to answer 'is this working as it should, here, now' - a bounded local probe log, a registry of declared invariant checks, and verdict records in the estate gate vocabulary (schisma/verdict/1). Local only: zero dependencies, no network surface. Schisma is a library crate with no binary and no /opt install: the invocation is the declared /opt path of record and this identity is authored from the crate manifest.",
+  "name": "ai.qompass/schisma",
+  "packages": [
+    {
+      "identifier": "schisma",
+      "registryType": "cargo",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.1.0"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/qompassai/schisma"
+  },
+  "title": "Schisma",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/qompassai/schisma"
+}
